@@ -18,7 +18,7 @@ namespace WinFormsApp1
             button3.Click += button3_Click; // Nút Xóa
         }
 
-        // Khi chọn 1 dòng trên ListView -> đổ dữ liệu lên các TextBox
+        
         private void listView1_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (listView1.SelectedItems.Count > 0)
